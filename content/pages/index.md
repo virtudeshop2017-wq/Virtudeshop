@@ -155,9 +155,9 @@ sections:
         self:
           textAlign: center
       type: Badge
-    elementId: ''
     variant: three-col-grid
     colors: bg-neutral-fg-dark
+    elementId: beneficios
     styles:
       self:
         padding:
@@ -403,6 +403,7 @@ sections:
   - type: CarouselSection
     title: null
     subtitle: What our customers say about us
+    elementId: depoimentos
     items:
       - title: >-
           “A designer knows he has achieved perfection not when there is nothing
@@ -580,7 +581,6 @@ sections:
             flexDirection: row
             justifyContent: center
         type: FeaturedItem
-    elementId: null
     variant: next-prev-nav
     colors: bg-light-fg-dark
     styles:
@@ -737,6 +737,7 @@ sections:
       color: text-primary
       type: Badge
     colors: bg-light-fg-dark
+    elementId: contato
     type: GenericSection
 seo:
   metaTitle: Home - Demo site
