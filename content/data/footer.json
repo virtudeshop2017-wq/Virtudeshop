@@ -1,33 +1,25 @@
 {
     "logo": {
         "url": "/images/logo-white.svg",
-        "altText": "Logo light",
+        "altText": "Virtude logo",
         "type": "ImageBlock"
     },
-    "text": "A description of your brand",
+    "text": "Virtude e um produto unico, elegante e premium para equipes que querem clareza e velocidade.",
     "primaryLinks": {
-        "title": "Product",
+        "title": "Produto",
         "links": [
             {
-                "label": "Features",
-                "altText": "Features page",
-                "url": "/",
+                "label": "Beneficios",
+                "altText": "Beneficios",
+                "url": "/#beneficios",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Pricing",
-                "url": "/pricing",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            },
-            {
-                "label": "Documentation",
-                "url": "/",
+                "label": "Contato",
+                "url": "/#contato",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
@@ -37,20 +29,20 @@
         "type": "FooterLinksGroup"
     },
     "secondaryLinks": {
-        "title": "Company",
+        "title": "Suporte",
         "links": [
             {
-                "label": "Careers",
-                "altText": "careers page",
-                "url": "/careers",
+                "label": "Depoimentos",
+                "altText": "Depoimentos",
+                "url": "/#depoimentos",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Blog",
-                "url": "/blog",
+                "label": "Fale com a Virtude",
+                "url": "/#contato",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",

@@ -13,7 +13,9 @@ module.exports = {
     theme: {
         extend: {
             boxShadow: {
-                header: '0px 2px 8px rgba(27, 32, 50, .08)'
+                header: '0 10px 28px rgba(30, 87, 10, 0.08), 0 2px 8px rgba(255, 222, 170, 0.14)',
+                sun: '0 26px 60px rgba(30, 87, 10, 0.16), 0 8px 22px rgba(255, 222, 170, 0.22)',
+                sunSoft: '0 18px 45px rgba(30, 87, 10, 0.12), 0 6px 16px rgba(255, 222, 170, 0.18)'
             },
             colors: {
                 light: themeStyle.light,
@@ -23,8 +25,8 @@ module.exports = {
                 primary: themeStyle.primary
             },
             fontFamily: {
-                sans: ['Inter', 'sans-serif'],
-                serif: ['Roboto Slab', 'serif']
+                sans: ['Manrope', 'sans-serif'],
+                serif: ['Manrope', 'sans-serif']
             },
             gridTemplateColumns: {
                 16: 'repeat(16, minmax(0, 1fr))'

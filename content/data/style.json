@@ -1,14 +1,14 @@
 {
-    "light": "#ffffff",
-    "dark": "#4A4A4A",
-    "neutral": "#E8E8EB",
-    "neutralAlt": "#DCDCDC",
-    "primary": "#2a2a2a",
+    "light": "#FDFDFB",
+    "dark": "#1B2A1A",
+    "neutral": "#F1F3EF",
+    "neutralAlt": "#E3E8DF",
+    "primary": "#2A6B13",
     "fontBody": "sans",
     "fontHeadlines": "sans",
     "h1": {
         "size": "6xl",
-        "weight": "normal",
+        "weight": "semibold",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -16,7 +16,7 @@
     },
     "h2": {
         "size": "5xl",
-        "weight": "normal",
+        "weight": "semibold",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -24,7 +24,7 @@
     },
     "h3": {
         "size": "3xl",
-        "weight": "normal",
+        "weight": "semibold",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -32,7 +32,7 @@
     },
     "h4": {
         "size": "2xl",
-        "weight": "normal",
+        "weight": "medium",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -40,7 +40,7 @@
     },
     "h5": {
         "size": "xl",
-        "weight": "normal",
+        "weight": "medium",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -48,7 +48,7 @@
     },
     "h6": {
         "size": "lg",
-        "weight": "normal",
+        "weight": "medium",
         "decoration": "none",
         "case": "none",
         "letterSpacing": "normal",
@@ -59,7 +59,7 @@
         "case": "none",
         "letterSpacing": "normal",
         "borderRadius": "DEFAULT",
-        "shadow": "none",
+        "shadow": "sun",
         "horizontalPadding": 30,
         "verticalPadding": 12,
         "type": "ThemeStyleButton"
@@ -69,7 +69,7 @@
         "case": "none",
         "letterSpacing": "normal",
         "borderRadius": "DEFAULT",
-        "shadow": "none",
+        "shadow": "sunSoft",
         "horizontalPadding": 30,
         "verticalPadding": 12,
         "type": "ThemeStyleButton"
